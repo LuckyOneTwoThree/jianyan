@@ -12,6 +12,8 @@
 
 **25 条对照评测 · 3 条发布红线 · 5 类文体实弹压测 · 7 个文件全部开源**
 
+[English](README.en.md) · [中文](README.md)
+
 ```bash
 git clone https://github.com/LuckyOneTwoThree/jianyan.git
 cp -r jianyan/skills/jianyan ~/.claude/skills/
@@ -174,7 +176,7 @@ jianyan/
 │   ├── evals-fixtures.md   # 评测素材库（关键片段 + 出处，可复现）
 │   └── verify.md           # --verify 联网核实（v1.5 预览 · 默认关闭）
 ├── CHANGELOG.md            # 版本演进与修复记录
-├── README.md
+├── README.md / README.en.md
 └── LICENSE (MIT)
 ```
 
